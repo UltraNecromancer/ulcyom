@@ -1,0 +1,43 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+backend/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets & local context
+context.txt
+
+# Sensitive documentation, plans, and security audits
+plans/
+docs/
+security/
+
+# Sample frontend preview (isolated prototype, do not commit or deploy)
+sample frontend/
+sample-frontend/
+
